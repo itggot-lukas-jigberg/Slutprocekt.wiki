@@ -1,2 +1,1 @@
-Appen ska kunna användas av vanliga människor som har datorn eller telefonen till hands som vill komma ihåg nått till en viss tid eller dag. T.ex så kan lärare som ofta glömmer saker kunna bli påminda när det är dags att lägga ut uppgifter på classroom eller maila något viktigt. 
-
+En lärare vid namn Mamuel Sarander har en dag med många lektioner och har inte tid att komma ihåg att han måste skicka mail och gå på utvecklingssamtal vid en vis tid. Därför använder han "Name"Application. Så att han inte behöver gå runt som ett nervvrak hela dan. Istället så kan han fokusera på annat viktigt lärar stuff. 
