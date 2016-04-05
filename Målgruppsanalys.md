@@ -1,1 +1,1 @@
-Jag tror att webapplikationen kommer kunnas användas av en stor målgrupp. Jag tycker att den skulle kunna passa till alla som vill ihågkomma saker. Men små barn, gamla människor och riktigt kassa datorpersoner kommer antagligen att få problem att använda den de inte kommer förstå hur datorn fungerar. 
+Den ska vara för lärare som behöver hålla många bollar i luften. Saker som tider, utvecklingssamtal, läxor, mail etc. Lärarna kommer antagligen behöva ha någon dator eller mobil till hands och ska kunna veta hur man använder något av dem. 
