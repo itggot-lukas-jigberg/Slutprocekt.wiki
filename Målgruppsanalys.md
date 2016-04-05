@@ -1,0 +1,1 @@
+Jag tror att webapplikationen kommer kunnas användas av en stor målgrupp. Jag tycker att den skulle kunna passa till alla som vill ihågkomma saker. Men små barn, gamla människor och riktigt kassa datorpersoner kommer antagligen att få problem att använda den de inte kommer förstå hur datorn fungerar. 
