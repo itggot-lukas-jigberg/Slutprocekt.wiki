@@ -1,0 +1,1 @@
+Applikationen skapas av ett eget företag "Unicorns Pixels" för att känna pengar själv. UP skapar bra webbsidor och applikationer. 
