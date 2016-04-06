@@ -1,1 +1,1 @@
-Applikationen skapas av ett eget företag "Unicorns Pixels" för att känna pengar själv. UP skapar bra webbsidor och applikationer. 
+Applikationen skapas av ett eget företag "EP" för att själva känna pengar. EP är en one man operation som arbetar med dem idéer som dem kommer upp med.  
