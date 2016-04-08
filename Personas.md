@@ -6,3 +6,6 @@ Hon är 20 år gammal och studerar fysik på Chalmers. Hon gillar hästar och at
 
 ## Johan Eklund
 Är en lärare på grundskolan i årskurs 5 medans han studerar på deltid. Han är 23 och gillar att läsa och att vara inne på internet. Han blir tipsad av en kollega att checka ut "namn" för den hjälper henna att hålla koll på sina lektioner. Johan känner att det är onödigt att ta reda på när hans lektioner börjar. Men sen kommer han på att han kan använda den hemma när han sitter framför datorn. Då han ofta glömmer av saker. Han bestämmer sig för att använda den hemma.
+
+## Brock Sten
+Herr sten är proffesor på chalmers och har varit lärare där i flera år nu. Han lär ut fysik. Han är nära 55 år gammal och gillar fysik och Rock musik. Han använder "namn" för att hålla koll på sina lektioner och för att dela det med sina elever.
