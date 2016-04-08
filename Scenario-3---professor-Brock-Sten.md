@@ -1,0 +1,1 @@
+Herr Sten har fått en ny klass med elever och ska dele hans lektioner med dem på "namn". Han öppnar den och klickar på "Invites". Där ser han "dela" knappen. Han klickar och det kommer upp ett fönster med "Du har delat med inga". Så han klickar på "lägg till".
