@@ -1,3 +1,5 @@
+Orginal Mockups 1-20
+
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/1.png)
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/2.png)
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/3.png)
@@ -18,4 +20,7 @@
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/18.png)
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/19.png)
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/20.png)
+
+Uppdatering till mockups: Efter att ha kollat på hemsidan så måste jag nu ändra min design för att faktiskt kunna ta nytta av hela hemsidan. Detta kommer då att ändra på nästan alla andra mockups eftersom att det är layoten jag vill ändra. Dock kommer inget annat nästan att ändras. Alla knappar kommer vara densamma och kommer sitta på samma plats.
+
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/21.png)
