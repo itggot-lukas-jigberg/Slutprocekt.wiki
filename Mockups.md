@@ -24,3 +24,5 @@ Orginal Mockups 1-20
 Uppdatering till mockups: Efter att ha kollat på hemsidan så måste jag nu ändra min design för att faktiskt kunna ta nytta av hela hemsidan. Detta kommer då att ändra på nästan alla andra mockups eftersom att det är layoten jag vill ändra. Dock kommer inget annat nästan att ändras. Alla knappar kommer vara densamma och kommer sitta på samma plats. Jag vill också markera hemsidan med vårat brandname för att kunna få alla som använder appen att se vilka som har skapat den.
 
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/21.png)
+
+Tids uppdateringar, efter att tiden har börjat att ta slut måste jag ta och göra ändringar på stylen. Tekniken kommer fungera den samma, men vi kommer få ta bort lite av användarvänligheten. Saker som vissa knappar och css. 
