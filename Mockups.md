@@ -25,4 +25,7 @@ Uppdatering till mockups: Efter att ha kollat på hemsidan så måste jag nu än
 
 ![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/21.png)
 
-Tids uppdateringar, efter att tiden har börjat att ta slut måste jag ta och göra ändringar på stylen. Tekniken kommer fungera den samma, men vi kommer få ta bort lite av användarvänligheten. Saker som vissa knappar och css. 
+Tids uppdateringar, efter att tiden har börjat att ta slut måste jag ta och göra ändringar på stylen. Tekniken kommer fungera den samma, men vi kommer få ta bort lite av användarvänligheten. Saker som vissa knappar och css.
+
+![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/22.png)
+![](https://raw.githubusercontent.com/itggot-lukas-jigberg/Slutprocekt/master/app/misc/23.png)
