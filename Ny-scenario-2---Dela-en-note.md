@@ -1,0 +1,1 @@
+Karl Malmberg har fått frågan om han kunde dela några av sina notiser med en kollega. Han går in på noten han vill dela. Sedan skriver han längst ner i den vita rutan in kollegans användarnamn "SuperCute" sen klickar han plus tecknet. Sen stänger han av webbläsaren.
